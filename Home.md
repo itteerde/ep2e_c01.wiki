@@ -1,6 +1,6 @@
 The Cell has been assembled by their Proxy Eludere...
 
-## Mission 1
+## Mission 3
 
 
 ##  [Iapetus Mission](https://github.com/itteerde/ep2e_c01/wiki/Iapetus-Mission)
