@@ -1,5 +1,3 @@
-IAPETUS
-
 Posted by: Zheng Feng,
 
 Firewall Proxy <Info Msg Rep>
