@@ -1,0 +1,1 @@
+- [Explorenaut](https://eclipsephase.github.io/en/16/21-robots.html?highlight=exploren#exploration-bots) `Multi-Use` EGR (Starting Gear), `EGR_2.71828`
