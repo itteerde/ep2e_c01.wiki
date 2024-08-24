@@ -13,8 +13,8 @@
 
 # Iapetus 
 * EGR -> connected to Pivo and Mo
-* Smith Davis
-* Jon Boi
-* Johnathan
-* FigBase
+* Smith Davis -> Issue with brainprint occured, assumption was out of date data
+* Jon Boi -> Issue with brainprint occured, assumption was out of date data
+* Johnathan -> Issue with brainprint occured, assumption was out of date data
+* FigBase -> Issue with brainprint occured, assumption was out of date data
 * Pivo/Ihao Mo -> IDs connected as a result of a need to use g-rep in order to get themselves out of trouble at Gateway Station
