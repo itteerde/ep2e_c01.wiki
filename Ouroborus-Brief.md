@@ -10,3 +10,5 @@
 ## Information Acquired on Mission
 
 <img src="https://github.com/itteerde/ep2e_c01/blob/main/img/Ouroboros_Level_01.webp"/>
+<img src="https://github.com/itteerde/ep2e_c01/blob/main/img/Ouroboros_Level_02.webp"/>
+<img src="https://github.com/itteerde/ep2e_c01/blob/main/img/Ouroboros_Level_03.webp"/>
