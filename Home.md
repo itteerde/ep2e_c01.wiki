@@ -9,4 +9,4 @@ The Cell has been assembled by their Proxy Eludere...
 
 
 ## Gear Options
-- `EGR_2.71828` [next default](https://github.com/itteerde/ep2e_c01/blob/main/egr/EGR_2.71828.json)
+- `EGR_2.71828` [next default](https://github.com/itteerde/ep2e_c01/blob/main/EGR_2.71828.json)
